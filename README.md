@@ -1,45 +1,35 @@
-<h1 align="center">Привет, я Иван Ширшиков 👋</h1>
+<h1 align="center">Hi, I'm Ivan Shirshikov 👋</h1>
 
 <p align="center">
-  <b>Backend-разработчик (Python, Go)</b> · студент НИУ ВШЭ<br>
-  Делаю сервисы, которые запускаются одной командой и стабильно работают без присмотра.
+  <b>Backend Developer (Python, Go)</b><br>
+  I build services that start with a single command and run reliably without babysitting.
 </p>
 
 <p align="center">
+  <a href="https://t.me/inklar1ty"><img src="https://img.shields.io/badge/Telegram-@inklar1ty-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:shirsikov759@gmail.com"><img src="https://img.shields.io/badge/Email-shirsikov759%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-### 🧑‍💻 Обо мне
+### 🧑‍💻 About me
 
-- Пишу бэкенд на **Python** (FastAPI, Django, DRF) и **Go**, разворачиваю в **Docker**-контейнерах за **nginx** с CI/CD на GitHub Actions.
-- Прошёл курс «Python-разработчик» в **Яндекс Практикуме**: REST API, Django, тестирование, парсеры, асинхронные сервисы, Docker и деплой.
-- Учусь в **НИУ ВШЭ**: проектная работа, алгоритмы, практикумы по информационной безопасности.
-- Довожу проекты до продакшена: тесты, миграции, резервные копии, HTTPS, заголовки безопасности и документация.
+- I write backends in **Python** (FastAPI, Django, DRF) and **Go**, and ship them in **Docker** containers behind **nginx** with CI/CD on GitHub Actions.
+- I take projects all the way to production: tests, migrations, backups, HTTPS, security headers and documentation.
 
-### 🚀 Проекты
+### 🛠 Tech stack
 
-| Проект | Что это | Стек |
-|---|---|---|
-| **[mqttmon](https://github.com/InKLaR1TY/mqttmon)** | Брокер MQTT 3.1.1, написанный с нуля без сторонних MQTT-библиотек. QoS 0/1, retained, Last Will, сессии, роли и права на топики, TLS. История показаний хранится в SQLite, есть веб-панель на React и эмулятор датчиков. Всё в одном Docker-контейнере, есть сравнительный бенчмарк с Eclipse Mosquitto. | Go · SQLite · React · Docker · GitHub Actions |
-| **Сайт салона красоты «Бриз»** <sub>(коммерческий, код закрыт)</sub> | Публичный сайт с серверным рендерингом и админ-панелью для владельца. Синхронизирует услуги и мастеров с DIKIDI, генерирует SEO-тексты через YandexGPT, восстанавливает доступ по SMS. Обработка фото, ежедневные бэкапы, автодеплой. | Python · FastAPI · SQLAlchemy · PostgreSQL · Jinja2 · nginx · Docker |
-| **[Федерация адаптивного хоккея](https://github.com/Studio-Yandex-Practicum/adaptive_hockey_federation)** <sub>(командный проект)</sub> | Сервис для реальной организации, сделанный командой в Студии Яндекс Практикума. С моей стороны: команды экспорта и импорта базы, переписанное наполнение БД, рефакторинг моделей и ER-диаграммы, переработанный базовый HTML-шаблон. | Python · Django · PostgreSQL · Docker |
-| **«Хрумс: Сад Монстриков»** <sub>(в разработке)</sub> | HTML5-игра для Яндекс Игр: idle-кликер со слиянием и коллекцией. Процедурная графика и звук, симуляция экономики, юнит- и e2e-тесты. | TypeScript · Phaser 3 · Vite · Playwright |
-
-### 🛠 Стек
-
-**Языки:** Python · Go · TypeScript / JavaScript · SQL<br>
-**Бэкенд:** FastAPI · Django · Django REST Framework · SQLAlchemy · Alembic · Pydantic<br>
-**Данные:** PostgreSQL · SQLite<br>
-**Фронтенд:** React · TypeScript · Phaser 3 · Vite<br>
-**Инфраструктура:** Docker · Docker Compose · nginx · Gunicorn / Uvicorn · Let's Encrypt · GitHub Actions · Linux<br>
-**Тесты:** pytest · Go testing · Playwright
+**Languages:** Python · Go · TypeScript / JavaScript · SQL<br>
+**Backend:** FastAPI · Django · Django REST Framework · SQLAlchemy · Alembic · Pydantic<br>
+**Databases:** PostgreSQL · SQLite<br>
+**Frontend:** React · TypeScript · Phaser 3 · Vite<br>
+**Infrastructure:** Docker · Docker Compose · nginx · Gunicorn / Uvicorn · Let's Encrypt · GitHub Actions · Linux<br>
+**Testing:** pytest · Go testing · Playwright
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,go,ts,fastapi,django,postgres,sqlite,docker,nginx,githubactions,linux,react&perline=12" alt="Стек">
+  <img src="https://skillicons.dev/icons?i=python,go,ts,fastapi,django,postgres,sqlite,docker,nginx,githubactions,linux,react&perline=12" alt="Tech stack">
 </p>
 
-### 📫 Связаться
+### 📫 Contact
 
-Открыт к стажировкам и junior backend-позициям. Пишите на **[shirsikov759@gmail.com](mailto:shirsikov759@gmail.com)**.
+Open to internships and junior backend roles. Reach me on Telegram **[@inklar1ty](https://t.me/inklar1ty)** or by email at **[shirsikov759@gmail.com](mailto:shirsikov759@gmail.com)**.
