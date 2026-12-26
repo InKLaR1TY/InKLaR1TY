@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ivan Shirshikov 👋</h1>
+![Ivan Shirshikov - Software Engineer](./banner.svg)
 
 <p align="center">
   <b>Backend Developer (Python, Go)</b><br>
